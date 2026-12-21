@@ -20,8 +20,8 @@ Site da minha empresa, com captura de leads, SEO, tema claro e escuro e portfól
 
 ## Tecnologias
 
-**Front-end:** JavaScript, TypeScript, React, Next.js, Tailwind CSS
-**Back-end:** PHP, MySQL, Supabase, Firebase
+**Front-end:** JavaScript, TypeScript, React, Next.js, Tailwind CSS<br>
+**Back-end:** PHP, MySQL, Supabase, Firebase<br>
 **Também já usei:** Python, Django, SQLite
 
 ## Contato
